@@ -1,0 +1,155 @@
+ body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: #22c55e;
+    font-size: 40px;
+}
+
+input {
+    padding: 12px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+button {
+    background-color: #22c55e;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.stats {
+    background-color: #222222;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 12px;
+    max-width: 500px;
+}
+
+.stats span {
+    color: #22c55e;
+    font-weight: bold;
+    font-size: 22px;
+}
+#workoutList {
+    list-style: none;
+    padding: 0;
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+#workoutList li {
+    background-color: #222222;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 12px;
+    text-align: left;
+}
+
+#workoutList button {
+    margin-left: 10px;
+}
+
+#workoutList button:first-of-type {
+    background-color: #dc2626;
+}
+
+#workoutList button:hover {
+    opacity: 0.8;
+}
+
+#workoutList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#workoutList button:first-of-type {
+    margin-left: auto;
+}
+
+#workoutList button {
+    width: 75px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    form input {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+    #workoutList li {
+        flex-wrap: wrap;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .stats {
+        padding: 15px;
+    }
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 850px;
+    background: transparent;
+    padding: 0;
+}
+
+.stat-card {
+    background-color: #222222;
+    border: 1px solid #333333;
+    border-radius: 15px;
+    padding: 25px 10px;
+    transition: 0.3s;
+}
+
+.stat-card p {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+.stat-card span {
+    font-size: 32px;
+    color: #22c55e;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: #22c55e;
+}
+
+@media (max-width: 600px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}

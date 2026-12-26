@@ -1,0 +1,49 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>FitTrack</h1>
+
+    <p>Track your daily workout</p>
+
+    <form>
+        <input type="text" id="exercise" placeholder="Exercise Name">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <input type="number" id="sets" placeholder="Sets">
+        <input type="number" id="reps" placeholder="Reps">
+
+        <button type="button" id="addBtn">Add Workout</button>
+    </form>
+
+    
+
+    <h2>Workout History</h2>
+    <ul id="workoutList"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html><div class="stats">
+
+    <div class="stat-card">
+        <p>Total Exercises</p>
+        <span id="totalExercises">0</span>
+    </div>
+
+    <div class="stat-card">
+        <p>Total Sets</p>
+        <span id="totalSets">0</span>
+    </div>
+
+    <div class="stat-card">
+        <p>Total Volume (kg)</p>
+        <span id="totalVolume">0</span>
+    </div>
+
+</div>
